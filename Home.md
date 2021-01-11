@@ -36,7 +36,6 @@ The project implements a Weighted and directed graph model, using data structure
 ![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/package%20hirarchy.PNG)
 
 ## Functions:
-![java_doc1](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/DWGraph_DS.PNG)
 
 Tests of this graph include:
 

@@ -30,3 +30,10 @@ And, when using load_from_json() func, the graph's algorithm is comaptible with 
 ### Bigger sized Graph
 ![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/example%20of%20json%20graph.png)
 
+## Using graph algorithms, in tests:
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%201.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%202.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%203.png)
+

@@ -12,11 +12,11 @@
 
 ![open_intellij2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/open2.png)
 
-## Make sure you insert all of the jars libraries into your IDEs path:
-![libs](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/libsUsed.PNG)
-
 ## Run Test!
-![Run_Ex2]()
+![Run_Ex2](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/running%20a%20test.png)
+
+## Walla!!
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/running%20a%20test%202.png)
 
 
 

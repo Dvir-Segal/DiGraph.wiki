@@ -17,4 +17,5 @@ to make them run faster, with accuracy, in less time.
 Share with us!
 
 Our algorithms:
-![our_strategy](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/main_strategy.PNG)
+* implementation of Dijakstra's algorithm
+* DFS

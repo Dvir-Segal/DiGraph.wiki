@@ -51,6 +51,3 @@ And, when using load_from_json() func, the graph's algorithm is comaptible with 
 ![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/little%20example%20of%20json%20graph.png)
 ### Bigger sized Graph
 ![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/example%20of%20json%20graph.png)
-
-
-

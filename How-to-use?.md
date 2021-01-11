@@ -1,7 +1,8 @@
 # **How to use?**
 
-You can start creating a graph by the command g = DiGraph(); 
-Then add nodes using the g.addNode (new NodeData()) command.
+You can start creating a graph by the command:
+g = DiGraph() 
+Then add nodes using the g.addNode (key) command.
 Continue as you wish. The project is full of descriptions about the functions and their use.
 
 ## All the files regards the graph are here:

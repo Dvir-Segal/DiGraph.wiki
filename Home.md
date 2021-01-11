@@ -2,8 +2,10 @@ B.S.D
 
 Welcome to the Ex3OOP wiki!
 
-# OPEN SOURCE
-# Written in Python
+## OPEN SOURCE
+## Written in Python
+
+# DiGraph()
 
 ## Project - Weighted and undirected graph model - 01/2021 
 

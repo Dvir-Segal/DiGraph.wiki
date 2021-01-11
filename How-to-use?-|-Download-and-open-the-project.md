@@ -15,16 +15,13 @@
 ## Make sure you insert all of the jars libraries into your IDEs path:
 ![libs](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/libsUsed.PNG)
 
-## Run EX2!
-![Run_Ex2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/openRunEx2.png)
-
-##walla!
-![welcome](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/WelcomeScreen.PNG)
+## Run Test!
+![Run_Ex2]()
 
 
 
 **********************************************************************
-## You also need, at first, to Build the project in your workplace.
-Here are some useful links, IntelliJ guides:
+## You might also need, at first, to Build the project in your workplace.
+Here are some useful links, PyCharm guides:
 * https://www.jetbrains.com/help/idea/compiling-applications.html
 * https://www.jetbrains.com/help/idea/creating-and-running-your-first-java-application.html

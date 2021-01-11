@@ -27,6 +27,7 @@ The project implements a Weighted and directed graph model, using data structure
 * setInfo()- Adding information to the nodes themselves, in two information values ("variables") for each node
 * isConnected()- Checking the connectivity of the graph, is it a connected graph or not.
 * copy()- Deep copy of a graph
+* load_from_json()-  Loads a graph from a json file (within a specific structure. id defined in "How to use?".)
 
 ##This graph is the "star" of the package API.
 ![api](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/package%20API.PNG)

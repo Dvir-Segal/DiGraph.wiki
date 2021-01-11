@@ -20,3 +20,13 @@ Continue as you wish. The project is full of descriptions about the functions an
 ## Here you can see how to use one of the graph algorithms-
 
 ![Running Tests2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Graph_Algo_Use.PNG)
+
+## Loading and saving from / to json files:
+When using save_tp_json() func,the graph is saved in this format.
+And, when using load_from_json() func, the graph's algorithm is comaptible with reading graph files in this format.
+
+### Little json graph
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/little%20example%20of%20json%20graph.png)
+### Bigger sized Graph
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/example%20of%20json%20graph.png)
+

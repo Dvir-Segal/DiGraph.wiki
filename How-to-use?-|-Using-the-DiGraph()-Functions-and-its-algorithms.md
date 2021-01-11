@@ -17,9 +17,31 @@ Continue as you wish. The project is full of descriptions about the functions an
 
 ![Running Tests1](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/DWGraph_DSTest.PNG)
 
-## Here you can see how to use one of the graph algorithms-
+## Here you can see how to use the basic functions of the graph:
 
-![Running Tests2](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/Graph_Algo_Use.PNG)
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test1%20graph.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20graph%202.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20graph%203.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20graph%204.png)
+
+## Here you can see how to use some of the graph algorithms-
+### Some are on g1 graph, illustrated:
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/Graph%20g1%20of%20test%20algo%20shortestPath.png)
+
+### Using graph algorithms, in tests:
+
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%201.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%202.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%203.png)
+
+![a](
+
 
 ## Loading and saving from / to json files:
 When using save_tp_json() func,the graph is saved in this format.
@@ -30,10 +52,5 @@ And, when using load_from_json() func, the graph's algorithm is comaptible with 
 ### Bigger sized Graph
 ![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/example%20of%20json%20graph.png)
 
-## Using graph algorithms, in tests:
-![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%201.png)
 
-![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%202.png)
-
-![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%203.png)
 

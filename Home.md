@@ -1,13 +1,12 @@
 B.S.D
-
-Welcome to the Ex3OOP wiki!
-
-## OPEN SOURCE
-## Written in Python
+### OPEN SOURCE
+### Written in Python
 
 # DiGraph()
 
 ## Project - Weighted and undirected graph model - 01/2021 
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/graph%20plot.jpeg)
 
 The project implements a Weighted and directed graph model, using data structures including HashMaps to represent the nodes and neighborhood relationships between them. 
 
@@ -41,10 +40,28 @@ The project implements a Weighted and directed graph model, using data structure
 Tests of this graph include:
 
 # Screenshots from the graph-
-![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/geoLocation.PNG)
+## graph tests:
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test1%20graph.png)
 
-##GeoLocation test
-![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/GeoLocation%20Test.PNG)
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20graph%202.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20graph%203.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20graph%204.png)
+
+## graph algorithms test:
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%201.png)
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/test%20algo%203.png)
+
+## Recommendation of layout:
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/example%20of%20layout.png)
+
+## Comparison of projects, and a Python library NetworkX, Java VS. Python:
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/comparison_word.PNG)
 
 
  

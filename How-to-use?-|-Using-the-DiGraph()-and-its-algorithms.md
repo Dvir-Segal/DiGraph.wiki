@@ -8,7 +8,7 @@ Continue as you wish. The project is full of descriptions about the functions an
 ## All the files regards the graph are here:
 
 ## Get into the DiGraph():
-![get_into_graph](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/get_into_graph.PNG)
+![get_into_graph](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/pyCharm%20diGraph%20menu.png)
 
 ## Some examples how to create a graph and use it,
 ## are in the tests. 

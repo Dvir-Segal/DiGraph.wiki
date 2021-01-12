@@ -63,6 +63,8 @@ Tests of this graph include:
 
 ![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/comparison_word.PNG)
 
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/compare_scc.PNG)
+
 
  
 Got any additions/ comments? We would love to hear. 

@@ -1,5 +1,5 @@
 ## Download the code to your PC:
-### (Some screenshots are shown on a different project of ours (SAME GRAPH, IN JAVA), but it is the same process)
+### (Some screenshots are shown on a different project of ours (SAME GRAPH, IN JAVA), but it is the same process for both.
 
 ![dowbload_the_code](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/download_the_code.PNG)
 

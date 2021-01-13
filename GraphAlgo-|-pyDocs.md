@@ -2,30 +2,31 @@ class GraphAlgo(GraphAlgoInterface):
     """This abstract class represents an interface of a graph algotirhms class."""
 
 
-  def __init__(self, graph=myGraph):  # , graph: DiGraph):
+         def __init__(self, graph=myGraph):  # , graph: DiGraph):
         """
-Init the graph on which this set of algorithms operates on.
-"""
-
-def get_graph(self) -> DiGraph:
-"""
-:return: the directed graph on which the algorithm works on.
+       Init the graph on which this set of algorithms operates on.
         """
 
-def load_from_json(self, file_name: str) -> bool:
-"""
+       def get_graph(self) -> DiGraph:
+        """
+       :return: the directed graph on which the algorithm works on.
+        """
+
+       def load_from_json(self, file_name: str) -> bool:
+        """
         Loads a graph from a json file.
         @param file_name: The path to the json file
         @returns True if the loading was successful, False o.w.
         """
 
- def save_to_json(self, file_name: str) -> bool:
-"""
+        def save_to_json(self, file_name: str) -> bool:
+         """
         Saves the graph in JSON format to a file
         @param file_name: The path to the out file
         @return: True if the save was successful, Flase o.w.
         """
-def shortest_path_list(self, src, dest):
+
+       def shortest_path_list(self, src, dest):
         """     returns the shortest path between src to dest - as an ordered List of nodes"""
 
 def shortest_path_dist(self, src, dest):
@@ -57,7 +58,7 @@ def shortest_path(self, id1: int, id2: int) -> (float, list):
     second time for reverse graph. After this time we get SCC for specific node"""
 
   def plot_graph(self) -> None:
-"""
+        """
         Plots the graph.
         If the nodes have a position, the nodes will be placed there.
         Otherwise, they will be placed in a random but elegant manner.

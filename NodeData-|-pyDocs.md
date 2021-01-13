@@ -1,10 +1,10 @@
 # class NodeData:
 ##    """ This abstract class represents a Node (a component of a graph) """
 
- def __init__(self):
- """
- Constructor for NodeData. the key is defined by a general counter.
- """
+    def __init__(self):
+    """
+    Constructor for NodeData. the key is defined by a general counter.
+    """
 
     def __repr__(self):
     """

@@ -1,5 +1,5 @@
-class GraphAlgo(GraphAlgoInterface):
-    """This abstract class represents an interface of a graph algotirhms class."""
+#class GraphAlgo(GraphAlgoInterface):
+##   """This abstract class represents an interface of a graph algotirhms class."""
 
 
          def __init__(self, graph=myGraph):  # , graph: DiGraph):

@@ -29,11 +29,8 @@ The project implements a Weighted and directed graph model, using data structure
 * copy()- Deep copy of a graph
 * load_from_json()-  Loads a graph from a json file (within a specific structure. id defined in "How to use?".)
 
-##This graph is the "star" of the package API.
-![api](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/package%20API.PNG)
-
 ##Package API's hierarchy
-![a](https://github.com/Dvir-Segal/Ex2OopUpdate/blob/master/Pictures/javadocs/API%20-%20DWGRAPH%20and%20gameService/package%20hirarchy.PNG)
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/pyCharm%20diGraph%20menu.png)
 
 ## Functions:
 

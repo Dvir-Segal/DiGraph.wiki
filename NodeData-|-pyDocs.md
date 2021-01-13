@@ -4,27 +4,26 @@
  def __init__(self):
  """
  Constructor for NodeData. the key is defined by a general counter.
-                """
+ """
 
-def __repr__(self):
+    def __repr__(self):
     """
     Tostring method
     """
 
    def setkey(self, key: int):  # replaces the constructor NodeData(int key) in previous project
-        """
+   """
              Sets the given NodeData key 
              @return
-        """
+   """
 
-def copyNodeData(self, n):
-"""
+   def copyNodeData(self, n):
+   """
       Copy constructor. takes a NodeData named n and copies it into this self NodeData.
       @return
-     """
+   """
 
     def getKey(self):
-
     """
       Returns the key (id) associated with this node.   
       @return

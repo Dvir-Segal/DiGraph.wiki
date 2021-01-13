@@ -29,10 +29,10 @@ class GraphAlgo(GraphAlgoInterface):
        def shortest_path_list(self, src, dest):
         """     returns the shortest path between src to dest - as an ordered List of nodes"""
 
-def shortest_path_dist(self, src, dest):
-"""returns the length of the shortest path between src to dest"""
+       def shortest_path_dist(self, src, dest):
+       """returns the length of the shortest path between src to dest"""
 
-def shortest_path(self, id1: int, id2: int) -> (float, list):
+    def shortest_path(self, id1: int, id2: int) -> (float, list):
     """
     Returns the shortest path from node id1 to node id2 using Dijkstra's Algorithm
     @param id1: The start node id

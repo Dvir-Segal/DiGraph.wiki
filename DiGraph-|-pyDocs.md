@@ -1,5 +1,5 @@
 # class DiGraph(GraphInterface):
-    """This class represents a graph."""
+   ## """This class represents a graph."""
 
 ## functions:
 

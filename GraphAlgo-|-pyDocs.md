@@ -3,7 +3,9 @@ class GraphAlgo(GraphAlgoInterface):
 
 
   def __init__(self, graph=myGraph):  # , graph: DiGraph):
-        """Init the graph on which this set of algorithms operates on."""
+        """
+Init the graph on which this set of algorithms operates on.
+"""
 
 def get_graph(self) -> DiGraph:
 """

@@ -48,7 +48,7 @@ Weight of path	List	Graph name
 
 
 
-ShortestPath in Java logs:
+# ShortestPath in Java logs:
 
 @Test
 void test_javaComparisonJson1() throws IOException {

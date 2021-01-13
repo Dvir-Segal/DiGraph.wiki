@@ -6,7 +6,7 @@ this Directed Weighted graph does stand on its on and you can use if for whateve
 ## Can I, the reader, add something to this project?
 of course! you are welcomed to try and:
 
-*Update the algorithms of the graph!
+* Update the algorithms of the graph!
 You can take upon a challgenge-
 Make 'em smarter, faster.
 try to improve the code we wrote, 

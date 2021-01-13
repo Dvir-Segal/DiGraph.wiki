@@ -4,7 +4,7 @@ B.S.D
 
 # DiGraph()
 
-## Project - Weighted and undirected graph model - 01/2021 
+## Project - Weighted and Directed graph model - 01/2021 
 
 ![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/graph%20plot1.png)
 

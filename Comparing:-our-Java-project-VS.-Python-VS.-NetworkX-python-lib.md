@@ -2,6 +2,9 @@ shortestPath() algorithm function runtime comparison:
 
 ![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/comparison_word.PNG)
 
+SCC algorithms functions runtime comparison:
+
+![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/%E2%80%8F%E2%80%8Fcompare_scc.PNG)
 Ex2 Java project VS. Ex3 Python project
 checking shortestPath from node with key 0 to a node with key 4
 	Ex3- time in sec	Ex2-time in sec 	Graph name

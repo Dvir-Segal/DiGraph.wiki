@@ -16,6 +16,7 @@ to make them run faster, with accuracy, in less time.
 
 Share with us!
 
-Our algorithms:
+We used the following algorithms:
 * implementation of Dijakstra's algorithm
 * DFS
+* Comparing with NetworkX python library for graphs

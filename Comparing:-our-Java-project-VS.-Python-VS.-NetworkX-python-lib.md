@@ -41,6 +41,15 @@ Weight of path	List	Graph name
 
 
 
+
+
+
+
+
+
+
+ShortestPath in Java logs:
+
 @Test
 void test_javaComparisonJson1() throws IOException {
     System.out.println("reading from file..."+ag1.load("G_10_80_1.json"));

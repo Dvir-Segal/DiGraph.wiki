@@ -1,5 +1,5 @@
-class NodeData:
-    """ This abstract class represents a Node (a component of a graph) """
+# class NodeData:
+##    """ This abstract class represents a Node (a component of a graph) """
 
  def __init__(self):
  """

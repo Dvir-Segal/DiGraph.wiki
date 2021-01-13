@@ -12,7 +12,7 @@ Make 'em smarter, faster.
 try to improve the code we wrote, 
 to make them run faster, with accuracy, in less time.
 
-*Add new algorithms, new features!
+* Add new algorithms, new features!
 
 Share with us!
 

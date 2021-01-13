@@ -53,14 +53,14 @@ class GraphAlgo(GraphAlgoInterface):
         @return: The list all SCC
         """
 
-   def bfs(self, g: DiGraph(), id1: int, has_family: dict) -> list:
-   """BFS algorithm: this method operates BFS twice: one for the original graph, and the
-   second time for reverse graph. After this time we get SCC for specific node"""
+    def bfs(self, g: DiGraph(), id1: int, has_family: dict) -> list:
+    """BFS algorithm: this method operates BFS twice: one for the original graph, and the
+    second time for reverse graph. After this time we get SCC for specific node"""
 
-  def plot_graph(self) -> None:
-        """
+    def plot_graph(self) -> None:
+    """
         Plots the graph.
         If the nodes have a position, the nodes will be placed there.
         Otherwise, they will be placed in a random but elegant manner.
         @return: None
-        """
+    """

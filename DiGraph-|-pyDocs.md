@@ -1,7 +1,7 @@
 # class DiGraph(GraphInterface):
     """This class represents a graph."""
 
-functions:
+## functions:
 
     def __init__(self):
         """

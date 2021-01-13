@@ -39,7 +39,7 @@ def shortest_path(self, id1: int, id2: int) -> (float, list):
     @return: The distance of the path, a list of the nodes ids that the path goes through
     """
 
- def connected_component(self, id1: int) -> list:
+        def connected_component(self, id1: int) -> list:
         """
         Finds the Strongly Connected Component(SCC) that node id1 is a part of him.
         @param id1: The node id

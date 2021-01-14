@@ -74,7 +74,9 @@ Tests of this graph include:
 
 
 Operating System: Windows
+
 Processor: i7
+
 Ram: 16 GB
 
 

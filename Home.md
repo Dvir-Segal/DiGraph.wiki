@@ -73,6 +73,9 @@ Tests of this graph include:
 ![a](https://github.com/Dvir-Segal/Ex3Oop/blob/master/pics/compare_scc.PNG)
 
 
+Operating System: Windows
+Processor: i7
+Ram: 16 GB
 
 
 
